@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>9칸 퍼즐</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game-card">
+      <p class="eyebrow">DIMENSION 03 / PUZZLE LAB</p>
+      <h1>9칸 퍼즐</h1>
+      <p class="description">입체 타일을 밀어 순서대로 정렬하세요.</p>
+
+      <section class="scoreboard" aria-label="게임 정보">
+        <div>
+          <span class="score-label">이동 횟수</span>
+          <strong id="move-count">0</strong>
+        </div>
+        <button id="new-game" type="button">새 게임</button>
+      </section>
+
+      <p id="game-status" class="game-status" role="status" aria-live="polite">타일을 눌러 게임을 시작하세요.</p>
+      <div id="puzzle-board" class="puzzle-board" role="grid" aria-label="9칸 퍼즐 보드"></div>
+      <p class="controls"><span aria-hidden="true">◆</span> 클릭 또는 방향키로 타일을 이동하세요.</p>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
